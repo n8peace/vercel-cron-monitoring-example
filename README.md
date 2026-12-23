@@ -69,6 +69,8 @@ The first call answers 401. The second answers `{"done":true,"processed":12}`. N
 
 Each run checks in ok when the route answers 2xx or 3xx, and fail when it throws or answers 4xx or 5xx. Your route's own answer and errors pass through unchanged. If the check-in service cannot be reached, the job still runs as normal.
 
+Is a job already not running? These two guides go through the causes: [Vercel cron job not running](https://spookyparticles.com/vercel-cron-job-not-running) and [GitHub Actions schedule not running](https://spookyparticles.com/github-actions-schedule-not-running).
+
 ## Use it for a job that is not a Vercel route
 
 Install the package with `npm i spooky-checkin` and set `SPOOKY_PING_URL` where the job runs.
